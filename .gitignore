@@ -1,0 +1,47 @@
+# ---- Data and generated outputs (never committed) ---------------------------
+data/
+output/
+figures/
+*.sas7bdat
+*.sas7bcat
+*.xpt
+*.sav
+*.dta
+*.rds
+*.RData
+*.rda
+*.csv
+*.tsv
+*.xlsx
+*.docx
+*.pdf
+*.png
+
+# ---- Machine-specific configuration (real paths live here) ------------------
+config/config.yml
+
+# ---- R artifacts ---------------------------------------------------------------
+.Rhistory
+.Rapp.history
+.Rproj.user/
+*.Rproj
+.Renviron
+.Rprofile
+renv/
+Rplots.pdf
+
+# ---- Python artifacts ----------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ---- Editor and OS files -------------------------------------------------------
+.DS_Store
+.vscode/
+.idea/
+.claude/
+*.swp
