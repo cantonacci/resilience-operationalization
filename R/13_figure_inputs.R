@@ -1,7 +1,7 @@
 # ---------------------------------------------------------------------------
 # 13_figure_inputs.R
-# Purpose  Write one tidy file per figure panel. The Python figure scripts
-#          read only these files, which hold aggregate values.
+# Purpose  Write one tidy file per figure panel, read by the Python figure
+#          scripts.
 # Inputs   Results of 04, 05, and 08.
 # Outputs  figure_inputs/score_order.csv, score_meta.csv,
 #          fig1a_cells.csv, fig1a_guides.csv, fig1b_composition.csv,

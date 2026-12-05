@@ -1,4 +1,4 @@
-# ---- Data and generated outputs (never committed) ---------------------------
+# ---- Data and generated outputs -----------------------------------------------
 data/
 output/
 figures/
@@ -17,7 +17,7 @@ figures/
 *.pdf
 *.png
 
-# ---- Machine-specific configuration (real paths live here) ------------------
+# ---- Local configuration -------------------------------------------------------
 config/config.yml
 
 # ---- R artifacts ---------------------------------------------------------------

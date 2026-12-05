@@ -47,7 +47,7 @@ def draw_a(fig, x0, y0):
         ramp = LinearSegmentedColormap.from_list("share", [NONE_GRAY, C.HUE[group]])
         ax_x = x0 + A_LEFT + j * (A_AX_W + A_GAP)
         ax = C.axes_mm(fig, ax_x, y0 + BELOW, A_AX_W, A_AX_H)
-        share = cells[share_col].to_numpy(dtype=float)                # a fraction of the ramp, not a color index
+        share = cells[share_col].to_numpy(dtype=float)                # position along the ramp, from 0 to 1
         ax.scatter(xs[order], ys[order], s=(diam.to_numpy()[order]) ** 2, c=ramp(share[order]),
                    marker="o", linewidths=0, zorder=2)
         if spec == "R2_resid_bin":       # youth below the fitted line are classified as resilient

@@ -4,8 +4,6 @@ Analysis code for "Operationalizing Resilience to Early Adversity: Implications 
 
 Using the Great Smoky Mountains Study (GSMS; N = 1,323, assessed from ages 9 to 30), the study compares ten operationalizations of resilience: their prevalence, agreement, and composition, their associations with ten childhood predictors, and how well they predict eight indices of adult functioning. Nine of the ten scores are computed from the same childhood measures of adversity, symptoms, and diagnosis; the tenth is the classification published in this cohort by Copeland et al. (2023).
 
-This repository contains **code only**. It contains no GSMS data, no participant-level derived data, and no result tables or figures; all of these are written to directories that are not tracked by git.
-
 ---
 
 ## Requirements
@@ -45,7 +43,7 @@ cp config/config.example.yml config/config.yml      # then edit config/config.ym
 | `output_dir` | result tables, figure inputs, formatted supplementary tables |
 | `figure_dir` | rendered figures |
 
-Paths are absolute or relative to the repository root. `config/config.yml` is not tracked by git.
+Paths are absolute or relative to the repository root.
 
 ---
 

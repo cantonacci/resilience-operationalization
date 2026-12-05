@@ -1,8 +1,7 @@
 # Copy this file to config/config.yml and set the paths for your machine.
-# Paths are absolute or relative to the repository root. config/config.yml is
-# not tracked by git.
+# Paths are absolute or relative to the repository root.
 
-# Directory that holds the GSMS data files (*.sas7bdat). Not distributed.
+# Directory that holds the GSMS data files (*.sas7bdat).
 data_dir: /path/to/gsms/data
 
 # Directory for result tables and figure inputs (created if missing).
